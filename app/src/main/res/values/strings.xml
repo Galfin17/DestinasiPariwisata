@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Destinasi Pariwisata</string>
+    <string name="tambah_destinasi">Tambah Destinasi</string>
+    <string name="edit_destinasi">Edit Destinasi</string>
+    <string name="detail_destinasi">Detail Destinasi</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="edit">Edit</string>
+    <string name="hapus">Hapus</string>
+    <string name="konfirmasi_hapus">Apakah Anda yakin ingin menghapus destinasi ini?</string>
+    <string name="ya">Ya</string>
+    <string name="tidak">Tidak</string>
+    <string name="berhasil_tambah">Destinasi berhasil ditambahkan</string>
+    <string name="berhasil_edit">Destinasi berhasil diperbarui</string>
+    <string name="berhasil_hapus">Destinasi berhasil dihapus</string>
+    <string name="gagal_operasi">Operasi gagal dilakukan</string>
+    <string name="nama_wajib">Nama destinasi harus diisi</string>
+    <string name="lokasi_wajib">Lokasi harus diisi</string>
+    <string name="deskripsi_wajib">Deskripsi harus diisi</string>
+    <string name="harga_invalid">Format harga tidak valid</string>
+    <string name="gratis">Gratis</string>
+</resources>

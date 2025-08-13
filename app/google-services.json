@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "314663832809",
+    "project_id": "destinasi-pariwisata",
+    "storage_bucket": "destinasi-pariwisata.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314663832809:android:cb3cb4ec2780b3044bb478",
+        "android_client_info": {
+          "package_name": "com.galfinilhami.destinasipariwisata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSMys-mOuIXu_eF_vBzLnPBCEUR-tXD3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
